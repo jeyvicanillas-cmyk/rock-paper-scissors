@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Blade Clash: Rock Paper Scissors</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Yuji+Syuku&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Yuji+Syuku&display=swap"></noscript>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="game.css"></head>
+<body><canvas id="bg"></canvas><div class="slash"></div>
+<header><a class="back" href="https://jeyvicanillas-cmyk.github.io/curriculum-vitae/#projects">← Back to CV</a><button class="mute">Sound on</button></header>
+<h1>Blade Clash: Rock Paper Scissors</h1>
+<div class="arena"><div><div class="cube" id="me"><i>✊</i><i>✋</i><i>✌️</i><i>斬</i></div>You: <b id="ws">0</b></div><div><div class="cube" id="cpu"><i>✊</i><i>✋</i><i>✌️</i><i>斬</i></div>Computer: <b id="ls">0</b></div></div><div class="pick"><button>✊ Rock</button><button>✋ Paper</button><button>✌️ Scissors</button></div><p id="result" aria-live="polite">Choose your move</p>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script defer src="fx.js"></script>
+<script defer src="app.js"></script>
+</body></html>
